@@ -1,0 +1,1 @@
+En el documento tecnico agregar el caso de trabajar con numeros negativos.
