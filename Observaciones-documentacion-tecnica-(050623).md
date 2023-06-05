@@ -5,3 +5,8 @@ En el requerimiento funcional tomar en cuenta lo siguiente:
 En el requerimiento tecnico tomar en cuenta lo siguiente:
 
 * Que lenjuage de programacion se va a utilizar.
+
+En el mockup:
+
+* Falta agregar la vista de la calculadora de data.
+* Falta agregar el boton de cambio de calculadora Standar a Data.
